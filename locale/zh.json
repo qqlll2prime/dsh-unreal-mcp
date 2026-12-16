@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Unreal 编辑器 MCP",
+    "description": "将 DeepSeek Harness 连接到正在运行的 Unreal Editor 的 MCP 服务器（http://127.0.0.1:8000/mcp），把编辑器工具集以 mcp__unreal__* 工具提供给代理。可访问编辑器中的 Actor、资产、蓝图、材质、场景、Niagara、Sequencer、UMG、自动化测试、配置设置以及 Fab 等。需要 Unreal Editor 保持打开并在 8000 端口监听，编辑器关闭时工具调用会失败。关闭此插件即可移除连接。"
+  }
+}

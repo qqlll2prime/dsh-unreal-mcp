@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Unreal Editor MCP",
+    "description": "Connects DeepSeek Harness to the MCP server of the running Unreal Editor at http://127.0.0.1:8000/mcp and exposes its toolsets as mcp__unreal__* tools. It reaches editor actors, assets, blueprints, materials, scenes, Niagara, Sequencer, UMG, automation tests, config settings, and Fab. The Unreal Editor must stay open with the server listening on port 8000; tool calls fail while it is closed. Disable this plugin to remove the connection."
+  }
+}

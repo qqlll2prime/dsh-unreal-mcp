@@ -1,0 +1,18 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="unreal-mcp-cube" x1="9" y1="5" x2="27" y2="23" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#86B8F5" />
+      <stop offset="1" stop-color="#5269E1" />
+    </linearGradient>
+    <linearGradient id="unreal-mcp-link" x1="8" y1="28.75" x2="28" y2="28.75" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#51CFDB" />
+      <stop offset="1" stop-color="#108792" />
+    </linearGradient>
+  </defs>
+  <path d="M18 5 27 9.5 18 14 9 9.5Z" fill="#86B8F5" fill-opacity="0.28" stroke="url(#unreal-mcp-cube)" stroke-width="2" stroke-linejoin="round" />
+  <path d="M9 9.5 18 14V23L9 18.5Z" fill="#5269E1" fill-opacity="0.18" stroke="url(#unreal-mcp-cube)" stroke-width="2" stroke-linejoin="round" />
+  <path d="M27 9.5 18 14V23l9-4.5Z" fill="#5269E1" fill-opacity="0.32" stroke="url(#unreal-mcp-cube)" stroke-width="2" stroke-linejoin="round" />
+  <rect x="8" y="27" width="20" height="3.5" rx="1.75" fill="url(#unreal-mcp-link)" />
+  <circle cx="11.5" cy="28.75" r="0.9" fill="#FFFFFF" />
+  <circle cx="24.5" cy="28.75" r="0.9" fill="#FFFFFF" />
+</svg>
